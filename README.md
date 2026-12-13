@@ -1,35 +1,35 @@
 # Fabián Muñoz
 
-**Desarrollo Backend · Automatización · Sistemas e IA Aplicada**  
+**Backend Development · Automation · Systems & Applied AI**  
 Concepción, Chile · `dev.fate.119@gmail.com`
 
-Enfocado en construir software modular, APIs backend en Python y flujos de automatización confiables, con especial interés en comprender los sistemas desde primeros principios (sistemas operativos, arquitectura Linux, redes y nube).
+Focused on building modular software, Python backend APIs, and reliable automation workflows, with a strong interest in understanding systems from first principles (operating systems, Linux architecture, networking, and cloud).
 
 ---
 
-### Proyectos destacados
+### Featured Projects
 
-- **Bot Modular de Inventario y Pedidos WhatsApp** *(Proyecto privado — En desarrollo)*  
-  API REST en **FastAPI** y **Pydantic v2** integrada con WhatsApp Business Cloud API. Arquitectura desacoplada con adaptadores intercambiables (SQLite, Firestore, Google Sheets), control de acceso por roles, gestión transaccional de stock/pedidos, integración de LLMs con guardrails y lectura de facturas PDF, contenerización con **Docker** y suite de pruebas en **Pytest**.
+- **Modular WhatsApp Inventory & Orders Bot** *(Private project — In development)*  
+  REST API built with **FastAPI** and **Pydantic v2** integrated with the WhatsApp Business Cloud API. Decoupled architecture with interchangeable adapters (SQLite, Firestore, Google Sheets), role-based access control, transactional stock/order management, LLM integration with guardrails and PDF invoice parsing, **Docker** containerization, and a **Pytest** test suite.
 
 - [**Web Media Converter**](https://github.com/119fate119/web-media-converter)  
-  Aplicación web en **Python / Django** para inspección técnica (`ffprobe`) y transcodificación de audio y video en servidor (`ffmpeg`), con persistencia de metadatos y estado de trabajos en SQLite.
+  Web application in **Python / Django** for technical inspection (`ffprobe`) and server-side audio/video transcoding (`ffmpeg`), with metadata and job status persistence in SQLite.
 
 - [**Knight of Babilonia**](https://github.com/119fate119/knight-of-babilonia)  
-  Juego 2D en **Python** enfocado en arquitectura desacoplada, especificación de mecánicas y pruebas automatizadas con **Pytest**.
+  2D game in **Python** focused on decoupled architecture, mechanics specification, and automated testing with **Pytest**.
 
 ---
 
-### Stack técnico
+### Tech Stack
 
-- **Backend y Lenguajes:** Python (FastAPI, Django, Pydantic v2), C/C++, Java, SQL
-- **IA y Flujos de Ingeniería:** Integración de LLMs (guardrails, extracción estructurada), agentes CLI y validación automatizada con Pytest
-- **Infraestructura, Datos y Sistemas:** Linux (CLI y administración), Docker, Git/GitHub, SQLite, Firestore, AWS (fundamentos), FFmpeg/FFprobe
+- **Backend & Languages:** Python (FastAPI, Django, Pydantic v2), C/C++, Java, SQL
+- **AI & Engineering Workflows:** LLM integration (guardrails, structured extraction), CLI agents, and automated validation with Pytest
+- **Infrastructure, Data & Systems:** Linux (CLI and administration), Docker, Git/GitHub, SQLite, Firestore, AWS (fundamentals), FFmpeg/FFprobe
 
 ---
 
-### Profundizando actualmente
+### Currently Exploring
 
-- *Operating Systems: Three Easy Pieces (OSTEP)* — concurrencia, memoria virtual y planificación de procesos.
-- *Linux From Scratch (LFS)* — construcción y arquitectura interna de sistemas Linux.
-- Arquitectura Cloud (AWS) y fundamentos de ciberseguridad.
+- *Operating Systems: Three Easy Pieces (OSTEP)* — concurrency, virtual memory, and process scheduling.
+- *Linux From Scratch (LFS)* — building and understanding Linux system internals.
+- Cloud Architecture (AWS) and cybersecurity fundamentals.
